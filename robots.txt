@@ -1,0 +1,1 @@
+User-agent: *\nAllow: /\n\nSitemap: https://wednessgraphic-cyber.github.io/wedness-studio/sitemap.xml\n
